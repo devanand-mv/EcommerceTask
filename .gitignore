@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Local SQLite Database Files
+backend/database.sqlite
+backend/*.sqlite
+backend/*.sqlite-journal
+backend/*.db
+database.sqlite
+*.sqlite
+
+# Environment variables & secrets
+.env
+.env.local
+backend/.env
+
+# Production Build outputs
+dist/
+**/dist/
+build/
+**/build/
+
+# Logs
+*.log
+**/logs/
+.system_generated/
+
+# Editor / IDE configuration
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+Thumbs.db
